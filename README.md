@@ -43,10 +43,10 @@ Typical workflow:
    The system identifies relevant medical data such as biomarkers, diagnoses, medications, and other key information.
 
 3. Review extracted values  
-   Users review extracted information before confirming it, ensuring the personal record remains accurate.
+   Users can review and edit extracted values in their record at any time.
 
 4. Build a health timeline  
-   Confirmed data becomes part of a structured timeline that helps visualize changes over time.
+   Extracted data becomes part of a structured timeline that helps visualize changes over time.
 
 ---
 
@@ -70,7 +70,7 @@ Medical records are highly sensitive. The core principle behind MedicalHistory.a
 
 Users remain in control of their own medical data.
 
-Documents are processed only to extract structured health information. Users review extracted values before confirming them in their personal record.
+Documents are processed only to extract structured health information. Users can review and edit extracted values and delete documents at any time.
 
 The application helps organize personal medical information and does not provide medical advice or diagnosis.
 
