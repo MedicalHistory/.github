@@ -4,6 +4,6 @@ MedicalHistory.app is a personal medical record system that helps people organiz
 
 Users can upload medical reports, extract biomarker values, and build a structured timeline of their health history.
 
-Track blood test results, organize medical records, and keep your health data in one secure place.
+Track blood test results, organize medical records, and keep your health data in one place.
 
 https://medicalhistory.app
